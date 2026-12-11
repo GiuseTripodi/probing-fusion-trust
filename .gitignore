@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+# data and outputs are never committed
+data/
+outputs/
+*.pt
+*.pth
+*.parquet
+slurm-*.out

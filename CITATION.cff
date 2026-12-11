@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Probing, Fusion, and Trustworthiness: A Systematic Evaluation of Foundation Model Representations for Multimodal Cancer Analysis"
+authors:
+  - family-names: Hu
+    given-names: Jingyu
+  - family-names: Tripodi
+    given-names: Giuseppe
+  - family-names: Naidoo
+    given-names: Reed
+  - family-names: McGough
+    given-names: Sarah F.
+  - family-names: Chakraborti
+    given-names: Tapabrata
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Probing, Fusion, and Trustworthiness: A Systematic Evaluation of Foundation Model Representations for Multimodal Cancer Analysis"
+  authors:
+    - family-names: Hu
+      given-names: Jingyu
+    - family-names: Tripodi
+      given-names: Giuseppe
+    - family-names: Naidoo
+      given-names: Reed
+    - family-names: McGough
+      given-names: Sarah F.
+    - family-names: Chakraborti
+      given-names: Tapabrata
+  collection-title: "ICML 2026 Workshop on Multi-modal Foundation Models and Large Language Models for Life Sciences"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2606.17115"
+  url: "https://arxiv.org/abs/2606.17115"
